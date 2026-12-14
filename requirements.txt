@@ -1,0 +1,7 @@
+lask
+flask-cors
+httpx
+pycryptodome
+protobuf
+protobuf-decoder
+google-play-scraper
